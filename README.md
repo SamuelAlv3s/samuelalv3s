@@ -1,17 +1,39 @@
-<img src="https://user-images.githubusercontent.com/49680351/134790328-8fbd5751-1d88-457a-8b86-fc7cc2b89ee8.gif" width="200px" align="right" alt="Computador">
+<a href="https://smk-portifolio.vercel.app/en"><img src="assets/header.svg" width="100%" alt="Samuel Alves, Front-end Software Engineer. React, TypeScript, Angular, React Native."></a>
 
-<h1 align="center">Hi 👋, I'm Samuel</h1>
+I build the interfaces people use to get real work done. In more than five years I have worked on a cloud WMS for large logistics operations, an AI product for a US company, an agribusiness platform and mobile apps.
 
-<h3 align="center">
-  Hello, my name is Samuel Alves, I'm a Software Developer, and an Information Systems student.
-</h3>
+**[Portfolio](https://smk-portifolio.vercel.app/en)** · **[LinkedIn](https://www.linkedin.com/in/samuel-alves-30a18a124/)** · **[Email](mailto:samuelalves681@gmail.com)** · **[X](https://twitter.com/smk2000_s)**
 
+## Experience
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/smk2000_s" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://twitter.com/smk2000_s" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/samuel-alves-30a18a124/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/samuel-alves-30a18a124/" height="30" width="40" /></a>
-</p>
+**TOTVS** · Software Analyst · 2023 to today<br>
+I develop and evolve a SaaS WMS for large-scale logistics: integrations, refactoring and performance in a microservices architecture.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://ionicframework.com" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Ionic_Logo.svg" alt="ionic" width="40" height="40"/> </a> <a href="https://jasmine.github.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jasmine/jasmine-icon.svg" alt="jasmine" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://karma-runner.github.io/latest/index.html" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/karma.svg" alt="karma" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mochajs.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://github.com/puppeteer/puppeteer" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pptrdev/pptrdev-official.svg" alt="puppeteer" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+**Melow AI** · Front-End Engineer, freelance · 2025<br>
+I built the chat, run management and visual pipeline modules of an AI product, standardized its front-end architecture and created its reusable components.
+
+**Vasta** · Front-End Developer · 2021 to 2023<br>
+I worked on three products in three markets: Fertili (agribusiness), Seu Menu (delivery) and BJJ Fanatics (sports).
+
+## What I work with
+
+| Area | Tools |
+|:--|:--|
+| **Front-end** | React, TypeScript, Angular, Next.js, microfrontends, Tailwind CSS, TanStack Query, Zustand, RxJS |
+| **Mobile** | React Native, Ionic, Capacitor |
+| **Quality** | Jest, Vitest, Testing Library, Playwright, Cypress, accessibility (WCAG) |
+| **Back-end** | Node.js, NestJS, Java, Spring Boot, GraphQL, RabbitMQ, PostgreSQL |
+| **Cloud** | AWS, Azure, Docker, GitHub Actions, Vercel |
+
+## Things I've built for fun and study
+
+- **[Fighting Game](https://github.com/SamuelAlv3s/Fighting-Game-Kaboom)**: a platform fighting game in TypeScript with Kaboom.js. [Play it](https://fighting-game-kaboom.vercel.app)
+- **[Tic Tac Toe](https://github.com/SamuelAlv3s/tic_tac_toe-kaboom)**: the classic, also in TypeScript with Kaboom.js. [Play it](https://tic-tac-toe-kaboom.vercel.app)
+- **Neon E-commerce**: an [API](https://github.com/SamuelAlv3s/neon-ecommerce-api) and an [app](https://github.com/SamuelAlv3s/neon-ecommerce-app) for listing products and saving orders.
+- **[Artemis](https://github.com/SamuelAlv3s/Artemis-chatbot)**: a Python chatbot built for my AI course at IFBA.
+
+---
+
+Based in Vitória da Conquista, Brazil. Information Systems graduate from IFBA. Off the clock: astronomy, music and photography.
+
+_Per aspera ad astra._

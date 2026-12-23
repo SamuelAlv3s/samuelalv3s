@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t">
+  <title id="t">Samuel Alves, Front-end Software Engineer</title>
+  <style>
+    text { font-family: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif }
+    .ring { fill: none; stroke: #a5b4fc; stroke-opacity: .22; stroke-width: 1.5 }
+    .planet { transform-origin: 960px 180px; animation: orbit linear infinite }
+    @keyframes orbit { from { transform: rotate(0deg) } to { transform: rotate(360deg) } }
+    @media (prefers-reduced-motion: reduce) { .planet { animation: none } }
+  </style>
+  <defs>
+    <linearGradient id="name" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f5ff"/><stop offset="1" stop-color="#a99cf8"/></linearGradient>
+    <radialGradient id="violet"><stop offset="0" stop-color="#4c3a9e" stop-opacity=".6"/><stop offset="1" stop-color="#4c3a9e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="teal"><stop offset="0" stop-color="#0e5263" stop-opacity=".65"/><stop offset="1" stop-color="#0e5263" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sun"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#c7d2fe"/><stop offset="1" stop-color="#8b5cf6"/></radialGradient>
+    <clipPath id="frame"><rect width="1200" height="360" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+  <rect width="1200" height="360" fill="#0a0a0f"/>
+  <ellipse cx="400" cy="110" rx="520" ry="300" fill="url(#violet)"/>
+  <ellipse cx="1000" cy="250" rx="430" ry="280" fill="url(#teal)"/>
+  <g fill="#ffffff">
+    <circle cx="992" cy="151" r="0.8" opacity="0.8"/>
+    <circle cx="161" cy="43" r="1" opacity="0.55"/>
+    <circle cx="531" cy="286" r="1.8" opacity="0.8"/>
+    <circle cx="772" cy="216" r="1.3" opacity="0.8"/>
+    <circle cx="156" cy="336" r="1.8" opacity="0.55"/>
+    <circle cx="1183" cy="344" r="0.8" opacity="0.55"/>
+    <circle cx="171" cy="322" r="1.3" opacity="0.55"/>
+    <circle cx="880" cy="223" r="1.8" opacity="0.55"/>
+    <circle cx="117" cy="346" r="1.8" opacity="0.35"/>
+    <circle cx="910" cy="189" r="1" opacity="0.8"/>
+    <circle cx="34" cy="339" r="1" opacity="0.35"/>
+    <circle cx="989" cy="139" r="1.3" opacity="0.35"/>
+    <circle cx="291" cy="323" r="1.3" opacity="0.8"/>
+    <circle cx="701" cy="322" r="1.3" opacity="0.8"/>
+    <circle cx="298" cy="60" r="1" opacity="0.55"/>
+    <circle cx="812" cy="164" r="1.8" opacity="0.55"/>
+    <circle cx="86" cy="281" r="1.8" opacity="0.55"/>
+    <circle cx="951" cy="87" r="0.8" opacity="0.35"/>
+    <circle cx="552" cy="286" r="0.8" opacity="0.8"/>
+    <circle cx="1185" cy="304" r="1.8" opacity="0.8"/>
+    <circle cx="861" cy="43" r="0.8" opacity="0.35"/>
+    <circle cx="967" cy="190" r="1.8" opacity="0.35"/>
+    <circle cx="741" cy="274" r="1.3" opacity="0.35"/>
+    <circle cx="1148" cy="56" r="0.8" opacity="0.35"/>
+    <circle cx="713" cy="335" r="1" opacity="0.55"/>
+    <circle cx="530" cy="294" r="1.8" opacity="0.8"/>
+    <circle cx="945" cy="247" r="1.3" opacity="0.55"/>
+    <circle cx="250" cy="309" r="0.8" opacity="0.35"/>
+    <circle cx="1145" cy="287" r="0.8" opacity="0.55"/>
+    <circle cx="257" cy="11" r="0.8" opacity="0.35"/>
+    <circle cx="208" cy="26" r="1" opacity="0.8"/>
+    <circle cx="1161" cy="226" r="1.3" opacity="0.8"/>
+    <circle cx="850" cy="245" r="1" opacity="0.35"/>
+    <circle cx="730" cy="17" r="0.8" opacity="0.8"/>
+    <circle cx="790" cy="108" r="1" opacity="0.35"/>
+    <circle cx="138" cy="50" r="1.3" opacity="0.55"/>
+    <circle cx="987" cy="62" r="1.3" opacity="0.8"/>
+    <circle cx="486" cy="314" r="0.8" opacity="0.55"/>
+    <circle cx="764" cy="153" r="0.8" opacity="0.8"/>
+    <circle cx="72" cy="347" r="0.8" opacity="0.55"/>
+    <circle cx="1015" cy="92" r="1.3" opacity="0.8"/>
+    <circle cx="649" cy="283" r="0.8" opacity="0.35"/>
+    <circle cx="967" cy="119" r="1" opacity="0.8"/>
+    <circle cx="905" cy="165" r="1" opacity="0.35"/>
+    <circle cx="1174" cy="39" r="0.8" opacity="0.8"/>
+    <circle cx="474" cy="73" r="1.3" opacity="0.55"/>
+    <circle cx="971" cy="321" r="0.8" opacity="0.55"/>
+    <circle cx="898" cy="172" r="0.8" opacity="0.55"/>
+    <circle cx="637" cy="32" r="1" opacity="0.55"/>
+    <circle cx="268" cy="62" r="1.8" opacity="0.55"/>
+    <circle cx="830" cy="54" r="1.3" opacity="0.8"/>
+    <circle cx="776" cy="114" r="1" opacity="0.8"/>
+    <circle cx="349" cy="289" r="1.3" opacity="0.55"/>
+    <circle cx="919" cy="35" r="1" opacity="0.55"/>
+    <circle cx="1077" cy="237" r="1.8" opacity="0.8"/>
+    <circle cx="584" cy="286" r="1" opacity="0.35"/>
+    <circle cx="425" cy="58" r="1.8" opacity="0.8"/>
+    <circle cx="1153" cy="316" r="1.8" opacity="0.55"/>
+    <circle cx="1128" cy="237" r="1.8" opacity="0.55"/>
+    <circle cx="758" cy="178" r="1.8" opacity="0.55"/>
+    <circle cx="1039" cy="116" r="1" opacity="0.35"/>
+    <circle cx="812" cy="107" r="0.8" opacity="0.35"/>
+    <circle cx="341" cy="14" r="1.8" opacity="0.35"/>
+    <circle cx="1077" cy="112" r="1" opacity="0.55"/>
+    <circle cx="973" cy="183" r="1.8" opacity="0.8"/>
+    <circle cx="160" cy="308" r="1.8" opacity="0.55"/>
+    <circle cx="108" cy="333" r="1" opacity="0.55"/>
+    <circle cx="276" cy="34" r="1.3" opacity="0.35"/>
+    <circle cx="1013" cy="288" r="0.8" opacity="0.35"/>
+  </g>
+  <circle class="ring" cx="960" cy="180" r="62"/>
+  <g class="planet" style="animation-duration:14s;animation-delay:-0.8s;transform:rotate(20deg)"><circle cx="1022" cy="180" r="9" fill="#22d3ee"/></g>
+  <circle class="ring" cx="960" cy="180" r="108"/>
+  <g class="planet" style="animation-duration:24s;animation-delay:-10.0s;transform:rotate(150deg)"><circle cx="1068" cy="180" r="13" fill="#a78bfa"/></g>
+  <circle class="ring" cx="960" cy="180" r="156"/>
+  <g class="planet" style="animation-duration:36s;animation-delay:-26.5s;transform:rotate(265deg)"><circle cx="1116" cy="180" r="8" fill="#c7d2fe"/></g>
+  <circle class="ring" cx="960" cy="180" r="208"/>
+  <g class="planet" style="animation-duration:52s;animation-delay:-28.9s;transform:rotate(200deg)"><circle cx="1168" cy="180" r="7" fill="#22d3ee"/></g>
+  <circle cx="960" cy="180" r="24" fill="url(#sun)"/>
+  <text x="62" y="112" font-size="23" font-weight="600" letter-spacing="2.4" fill="#22d3ee">FRONT-END SOFTWARE ENGINEER</text>
+  <path fill="url(#name)" d="M83.8 206.6Q77.5 206.6 72.2 205.8Q66.8 204.9 62.4 202.6V189.3H72.6Q74 191.2 76.1 192.6Q78.2 194 81.1 194Q83.5 194 84.5 192.7Q85.5 191.5 85.5 189Q80.9 188.6 76.7 187.6Q72.4 186.5 69.1 184.6Q65.8 182.6 63.9 179.3Q61.9 176 61.9 171Q61.9 164.3 64.9 160.5Q67.9 156.6 73.1 155Q78.3 153.4 84.9 153.4Q91.6 153.4 96.6 154.4Q101.7 155.4 106 157.4V170.6H95.8Q94.5 168.7 92.5 167.3Q90.5 165.9 87.6 165.9Q85.3 165.9 84.2 167.3Q83.2 168.8 83.2 171.3Q88.3 171.5 92.7 172.4Q97.1 173.3 100.4 175.3Q103.6 177.4 105.4 180.9Q107.2 184.3 107.2 189.7Q107.2 194.5 105.4 197.8Q103.6 201.1 100.4 203Q97.2 204.9 92.9 205.8Q88.7 206.6 83.8 206.6ZM111.6 206V188.9L115.7 188.1L125.7 153.9H153.7L163.8 188.1L167.9 188.9V206H148.6L146.8 197.3H132.6L130.8 206ZM135.6 185.6H143.9L139.7 166ZM172.2 206V191.3L177.5 190.4V169.5L172.2 168.6V153.9H199.2L210.1 173.9L220.9 153.9H248V168.6L242.6 169.5V190.4L248 191.3V206H220.9V180.6L210.1 199.3L199.2 180.6V206ZM284.9 206.6Q275.8 206.6 269.5 204Q263.1 201.4 259.8 195.8Q256.5 190.2 256.5 181.1V169.5L251.1 168.6V153.9H281.3V168.6L276 169.5V180.4Q276 185.4 277.8 187.8Q279.6 190.2 284.6 190.2Q289.7 190.2 291.5 187.8Q293.3 185.4 293.3 180.4V169.5L288 168.6V153.9H315V168.6L309.7 169.5V181.1Q309.7 193.7 303.5 200.2Q297.3 206.6 284.9 206.6ZM318.2 206V191.3L323.5 190.4V169.6L318.2 168.7V153.9H364.5V171.3H359.1Q356.5 169.5 353.1 168.2Q349.7 166.9 345.2 166.9V176.2L355.4 174V186L345.2 183.8V193Q349.6 193 353 191.7Q356.4 190.5 358.8 188.6H364.5V206ZM368.8 206V191.3L374.1 190.4V169.5L368.8 168.6V153.9H400.8V168.6L395.8 169.5V193Q399.1 193 401.5 191.6Q403.9 190.3 405.5 188.6H411.2V206ZM437.5 206V188.9L441.7 188.1L451.7 153.9H479.7L489.7 188.1L493.9 188.9V206H474.6L472.8 197.3H458.6L456.8 206ZM461.5 185.6H469.9L465.7 166ZM498.1 206V191.3L503.4 190.4V169.5L498.1 168.6V153.9H530.1V168.6L525.1 169.5V193Q528.4 193 530.8 191.6Q533.2 190.3 534.8 188.6H540.4V206ZM564.6 206 550.8 169.5 544.6 168.6V153.9H577.3V168.6L573.6 169.5L579.4 188.7L585.3 169.5L581.6 168.6V153.9H608.8V168.6L602.6 169.5L588.8 206ZM612 206V191.3L617.4 190.4V169.6L612 168.7V153.9H658.3V171.3H652.9Q650.3 169.5 646.9 168.2Q643.5 166.9 639.1 166.9V176.2L649.2 174V186L639.1 183.8V193Q643.4 193 646.8 191.7Q650.2 190.5 652.7 188.6H658.3V206ZM684.8 206.6Q678.5 206.6 673.2 205.8Q667.9 204.9 663.4 202.6V189.3H673.6Q675.1 191.2 677.1 192.6Q679.2 194 682.2 194Q684.5 194 685.5 192.7Q686.5 191.5 686.5 189Q681.9 188.6 677.7 187.6Q673.5 186.5 670.2 184.6Q666.8 182.6 664.9 179.3Q663 176 663 171Q663 164.3 665.9 160.5Q668.9 156.6 674.1 155Q679.3 153.4 686 153.4Q692.6 153.4 697.7 154.4Q702.8 155.4 707.1 157.4V170.6H696.9Q695.5 168.7 693.5 167.3Q691.5 165.9 688.7 165.9Q686.3 165.9 685.3 167.3Q684.2 168.8 684.2 171.3Q689.4 171.5 693.8 172.4Q698.2 173.3 701.4 175.3Q704.6 177.4 706.4 180.9Q708.2 184.3 708.2 189.7Q708.2 194.5 706.4 197.8Q704.6 201.1 701.4 203Q698.2 204.9 694 205.8Q689.8 206.6 684.8 206.6Z"/>
+  <text x="62" y="262" font-size="23" fill="#cbd5e1">React · TypeScript · Angular · React Native</text>
+  </g>
+</svg>
