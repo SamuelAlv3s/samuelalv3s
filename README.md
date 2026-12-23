@@ -1,6 +1,6 @@
-<a href="https://smk-portifolio.vercel.app/en"><img src="assets/header.svg" width="100%" alt="Samuel Alves, Software Engineer. React, TypeScript, Angular, React Native."></a>
+<a href="https://smk-portifolio.vercel.app/en"><img src="assets/header.svg" width="100%" alt="Samuel Alves, Software Engineer. AI products, React, TypeScript, Angular, React Native."></a>
 
-I build the interfaces people use to get real work done. In more than five years I have worked on a cloud WMS for large logistics operations, an AI product for a US company, an agribusiness platform and mobile apps.
+I build AI-powered products and the interfaces people rely on to get real work done. From LLM features to the last pixel, I take ideas all the way to production. More than five years shipping: a cloud WMS for large logistics operations, an AI product for a US company, an agribusiness platform and mobile apps.
 
 **[Portfolio](https://smk-portifolio.vercel.app/en)** · **[LinkedIn](https://www.linkedin.com/in/samuel-alves-30a18a124/)** · **[Email](mailto:samuelalves681@gmail.com)**
 
@@ -19,21 +19,16 @@ I worked on three products in three markets: Fertili (agribusiness), Seu Menu (d
 
 | Area | Tools |
 |:--|:--|
-| **Front-end** | React, TypeScript, Angular, Next.js, microfrontends, Tailwind CSS, TanStack Query, Zustand, RxJS |
+| **AI products** | LLM features with Vercel AI SDK, Gemini and OpenAI models, structured outputs, image understanding, prompt design, AI chat and visual pipeline interfaces |
+| **AI-driven development** | Claude Code with my own custom skills, Cursor with project rules |
+| **Front-end** | React 19, Next.js 16 (App Router, Server Components), TypeScript, Angular (signals, RxJS), Astro, microfrontends, TanStack Query, Zustand |
+| **UI and motion** | Tailwind CSS, shadcn/ui, Radix UI, Motion, GSAP, accessibility (WCAG), Core Web Vitals |
 | **Mobile** | React Native, Ionic, Capacitor |
-| **Quality** | Jest, Vitest, Testing Library, Playwright, Cypress, accessibility (WCAG) |
-| **Back-end** | Node.js, NestJS, Java, Spring Boot, GraphQL, RabbitMQ, PostgreSQL |
-| **Cloud** | AWS, Azure, Docker, GitHub Actions, Vercel |
-
-## Things I've built for fun and study
-
-- **[Fighting Game](https://github.com/SamuelAlv3s/Fighting-Game-Kaboom)**: a platform fighting game in TypeScript with Kaboom.js. [Play it](https://fighting-game-kaboom.vercel.app)
-- **[Tic Tac Toe](https://github.com/SamuelAlv3s/tic_tac_toe-kaboom)**: the classic, also in TypeScript with Kaboom.js. [Play it](https://tic-tac-toe-kaboom.vercel.app)
-- **Neon E-commerce**: an [API](https://github.com/SamuelAlv3s/neon-ecommerce-api) and an [app](https://github.com/SamuelAlv3s/neon-ecommerce-app) for listing products and saving orders.
-- **[Artemis](https://github.com/SamuelAlv3s/Artemis-chatbot)**: a Python chatbot built for my AI course at IFBA.
+| **Back-end** | Node.js, NestJS, Fastify, Java, Spring Boot, GraphQL, RabbitMQ, microservices |
+| **Data** | PostgreSQL, Drizzle ORM, Turso, Redis, Supabase, Convex, Firebase |
+| **Cloud and delivery** | AWS (Lambda, S3, CloudFront), Azure, Vercel, Docker, GitHub Actions |
+| **Quality** | Playwright, Vitest, Jest, Cypress, Testing Library |
 
 ---
 
 Based in Vitória da Conquista, Brazil. Information Systems graduate from IFBA. Off the clock: astronomy, music and photography.
-
-_Per aspera ad astra._
