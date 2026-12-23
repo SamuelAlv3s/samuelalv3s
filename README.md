@@ -2,7 +2,7 @@
 
 I build the interfaces people use to get real work done. In more than five years I have worked on a cloud WMS for large logistics operations, an AI product for a US company, an agribusiness platform and mobile apps.
 
-**[Portfolio](https://smk-portifolio.vercel.app/en)** · **[LinkedIn](https://www.linkedin.com/in/samuel-alves-30a18a124/)** · **[Email](mailto:samuelalves681@gmail.com)** · **[X](https://twitter.com/smk2000_s)**
+**[Portfolio](https://smk-portifolio.vercel.app/en)** · **[LinkedIn](https://www.linkedin.com/in/samuel-alves-30a18a124/)** · **[Email](mailto:samuelalves681@gmail.com)**
 
 ## Experience
 
