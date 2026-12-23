@@ -4,6 +4,16 @@ I build AI-powered products and the interfaces people rely on to get real work d
 
 **[Portfolio](https://smk-portifolio.vercel.app/en)** · **[LinkedIn](https://www.linkedin.com/in/samuel-alves-30a18a124/)** · **[Email](mailto:samuelalves681@gmail.com)**
 
+## AI engineering
+
+Anyone can call a model. I build the product around it, so the answer is fast, grounded and safe to use.
+
+- **AI that acts, with people in control.** I built an inbox that reads Instagram comments, drafts replies grounded in the store's product catalog and publishes them only after human approval.
+- **From photo to structured data.** I turn a picture of a supermarket price label into validated product data, with a manual path ready when the image can't be read.
+- **Speed and cost by design.** I route each task to the right model and tune its reasoning. In one recipe generation flow, that cut the wait from about 12 seconds to 4.5.
+- **Guardrails in code, not just in the prompt.** Schema-validated outputs, user input kept separate from instructions, usage limits and graceful fallbacks.
+- **Interfaces for AI work.** At Melow AI, I built the chat, run management and visual pipelines people use to operate an AI product.
+
 ## Experience
 
 **TOTVS** · Software Analyst · 2023 to today<br>
@@ -19,8 +29,7 @@ I worked on three products in three markets: Fertili (agribusiness), Seu Menu (d
 
 | Area | Tools |
 |:--|:--|
-| **AI products** | LLM features with Vercel AI SDK, Gemini and OpenAI models, structured outputs, image understanding, prompt design, AI chat and visual pipeline interfaces |
-| **AI-driven development** | Claude Code with my own custom skills, Cursor with project rules |
+| **AI** | Vercel AI SDK, Gemini, multimodal input, structured outputs, grounding, human-in-the-loop flows |
 | **Front-end** | React 19, Next.js 16 (App Router, Server Components), TypeScript, Angular (signals, RxJS), Astro, microfrontends, TanStack Query, Zustand |
 | **UI and motion** | Tailwind CSS, shadcn/ui, Radix UI, Motion, GSAP, accessibility (WCAG), Core Web Vitals |
 | **Mobile** | React Native, Ionic, Capacitor |
