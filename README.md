@@ -1,4 +1,4 @@
-<a href="https://smk-portifolio.vercel.app/en"><img src="assets/header.svg" width="100%" alt="Samuel Alves, Front-end Software Engineer. React, TypeScript, Angular, React Native."></a>
+<a href="https://smk-portifolio.vercel.app/en"><img src="assets/header.svg" width="100%" alt="Samuel Alves, Software Engineer. React, TypeScript, Angular, React Native."></a>
 
 I build the interfaces people use to get real work done. In more than five years I have worked on a cloud WMS for large logistics operations, an AI product for a US company, an agribusiness platform and mobile apps.
 
